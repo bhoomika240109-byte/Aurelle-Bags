@@ -200,27 +200,6 @@
     color: #ffffff;
 }
 
-/* Tablet */
-
-@media (max-width: 900px) {
-    .product-page {
-        padding: 0 4% 45px;
-    }
-
-    .product-layout {
-        grid-template-columns: 1fr 1fr;
-        gap: 30px;
-    }
-
-    .product-main-image {
-        height: 460px;
-    }
-
-    .product-details h1 {
-        font-size: 34px;
-    }
-}
-
 /* Mobile */
 
 @media (max-width: 600px) {
